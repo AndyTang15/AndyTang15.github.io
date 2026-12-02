@@ -2,13 +2,13 @@ const publications = [
     {
         image: "images/webp/CoTG.webp",
         title: "Narrative Action Evaluation With Contrastive Text Generation",
-        authors: "Shiyi Zhang, <strong>Yansong Tang</strong>, Tianrui Zhu, Sule Bai, Guangyi Chen, Lei Chen, Junle Wang, Jiwen Lu",
+        authors: "Shiyi Zhang*, <strong>Yansong Tang*#</strong>, Tianrui Zhu*, Sule Bai, Guangyi Chen, Lei Chen, Junle Wang, Jiwen Lu",
         venue: "IEEE Transactions on Pattern Analysis and Machine Intelligence (<strong>TPAMI</strong>)",
         year: 2026,
         links: [
             { label: "Paper", url: "https://ieeexplore.ieee.org/document/11812684" },
-            { label: "Conference Version", url: "https://openaccess.thecvf.com/content/CVPR2024/html/Zhang_Narrative_Action_Evaluation_with_Prompt-Guided_Multimodal_Interaction_CVPR_2024_paper.html" },
-            { label: "Conference Code", url: "https://github.com/shiyi-zh0408/NAE_CVPR2024" }
+            { label: "Code", url: "https://github.com/shiyi-zh0408/NAE_CVPR2024" },
+            { label: "Conference Version", url: "https://openaccess.thecvf.com/content/CVPR2024/html/Zhang_Narrative_Action_Evaluation_with_Prompt-Guided_Multimodal_Interaction_CVPR_2024_paper.html" }
         ],
         description: "CoTG uses an exemplar video to generate commentary on an athlete's performance and predict an action quality score.",
         selected: true,
