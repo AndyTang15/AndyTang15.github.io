@@ -1,5 +1,20 @@
 const publications = [
     {
+        image: "images/webp/CoTG.webp",
+        title: "Narrative Action Evaluation With Contrastive Text Generation",
+        authors: "Shiyi Zhang, <strong>Yansong Tang</strong>, Tianrui Zhu, Sule Bai, Guangyi Chen, Lei Chen, Junle Wang, Jiwen Lu",
+        venue: "IEEE Transactions on Pattern Analysis and Machine Intelligence (<strong>TPAMI</strong>)",
+        year: 2026,
+        links: [
+            { label: "Paper", url: "https://ieeexplore.ieee.org/document/11812684" },
+            { label: "Conference Version", url: "https://openaccess.thecvf.com/content/CVPR2024/html/Zhang_Narrative_Action_Evaluation_with_Prompt-Guided_Multimodal_Interaction_CVPR_2024_paper.html" },
+            { label: "Conference Code", url: "https://github.com/shiyi-zh0408/NAE_CVPR2024" }
+        ],
+        description: "CoTG uses an exemplar video to generate commentary on an athlete's performance and predict an action quality score.",
+        selected: true,
+        topics: ["Multimodal understanding"],
+    },
+    {
         image: "images/SAOC.jpg",
         title: "Semantic-Assisted Object Clustering for Multi-Modal Referring Video Segmentation",
         authors: "Yong Liu, Zhuoyan Luo, Yicheng Xiao, Yitong Wang, Shuyan Li, Xiu Li, Yujiu Yang, <strong>Yansong Tang#</strong>",
@@ -645,19 +660,6 @@ const publications = [
         description: "We propose an accurate data-free post-training quantization framework of diffusion models (ADP-DM) for efficient image generation.",
         selected: true,
         topics: ["Visual generation"],
-    },
-    {
-        image: "images/aqa-mi.jpg",
-        title: "Narrative Action Evaluation with Prompt-Guided Multimodal Interaction",
-        authors: "Shiyi Zhang*, Sule Bai*, Guangyi Chen, Lei Chen, Jiwen Lu, Junle Wang, <strong>Yansong Tang#</strong>",
-        venue: "IEEE/CVF Conference on Computer Vision and Pattern Recognition (<strong>CVPR</strong>)",
-        year: 2024,
-        links: [
-            { label: "arXiv", url: "https://arxiv.org/abs/2404.14471" },
-            { label: "Code", url: "https://github.com/shiyi-zh0408/NAE_CVPR2024" }
-        ],
-        description: "We investigate a new problem called narrative action evaluation (NAE) and propose a prompt-guided multimodal interaction framework.",
-        topics: ["Multimodal understanding"],
     },
     {
         image: "images/dpmesh.png",
