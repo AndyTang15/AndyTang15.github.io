@@ -160,6 +160,62 @@ const publications = [
         topics: ["Visual generation"],
     },
     {
+        image: "images/webp/UA-NWM.webp",
+        title: "Uncertainty-Aware World Model for Aerial Image-Goal Navigation",
+        authors: "Deyi Zhu*, Haoyu Fan*, Yinan Zhu, Weichen Zhang, Shilin Ma, Xinlei Chen, <strong>Yansong Tang#</strong>",
+        venue: "The Fifteenth International Conference on Learning Representations (<strong>ICLR</strong>)",
+        year: 2027,
+        links: [
+            { label: "arXiv", url: "https://arxiv.org/abs/2608.05597" },
+            { label: "Code", url: "https://github.com/DurYi/UA-NWM" },
+            { label: "Project Page", url: "https://duryi.github.io/UA-NWM-Project-Page/" },
+        ],
+        description: "UA-NWM ranks flight paths by estimating how likely each path is to lead to the view shown in a goal image.",
+        selected: true,
+        topics: ["Embodied agent"],
+    },
+    {
+        image: "images/webp/CuRe.webp",
+        title: "CuRe: Claim-Level Rubric Rewards for Video Captioning",
+        authors: "Mingqi Gao*, Hongyuan Dong*, Yifei Chen*, Zhisheng Zhong, Zheng Ruan, Wenjin Hou, Yu Chen, Han Hu, <strong>Yansong Tang#</strong>",
+        venue: "The Fifteenth International Conference on Learning Representations (<strong>ICLR</strong>)",
+        year: 2027,
+        links: [
+            { label: "arXiv", url: "https://arxiv.org/abs/2607.05150" },
+        ],
+        description: "CuRe verifies individual claims in video captions against the video to reward accurate details, including those missing from reference captions.",
+        selected: true,
+        topics: ["Multimodal understanding"],
+    },
+    {
+        image: "images/webp/SAGE.webp",
+        title: "Skill-Routed Agentic Delegation for Tool-Integrated Visual Reasoning",
+        authors: "Yuji Wang*, Jilin Yu*, Xiaoyu Wang*, Tianrui Zhu, Jiajun Dong, Teng Hu, Yi Liu, Dianhai Yu, <strong>Yansong Tang#</strong>",
+        venue: "The Forty-First AAAI Conference on Artificial Intelligence (<strong>AAAI</strong>)",
+        year: 2027,
+        links: [
+            { label: "arXiv", url: "https://arxiv.org/abs/2612.11154" },
+            { label: "Code", url: "https://github.com/VoyageWang/SAGE" },
+        ],
+        description: "SAGE delegates visual reasoning subtasks to agents equipped with relevant skills and tools.",
+        selected: true,
+        topics: ["Multimodal understanding"],
+    },
+    {
+        image: "images/webp/AdaThinkV.webp",
+        title: "AdaThinkV: Adaptive Thinking for Token-Efficient Video Reasoning",
+        authors: "Jingqi Tian*, Haoji Zhang*, Lin Chen*, Hongbo Jin, Haonan Xu, Tianrui Zhu, Xingming Shui, Shilin Ma, Wenjing Yang, <strong>Yansong Tang#</strong>",
+        venue: "The Forty-First AAAI Conference on Artificial Intelligence (<strong>AAAI</strong>)",
+        year: 2027,
+        links: [
+            { label: "arXiv", url: "https://arxiv.org/abs/2608.01980" },
+            { label: "Project Page", url: "https://trilarflagz.github.io/AdaThinkV/" },
+        ],
+        description: "AdaThinkV learns when to answer a video question directly and when to spend more tokens on reasoning.",
+        selected: true,
+        topics: ["Multimodal understanding"],
+    },
+    {
         image: "images/TAIHRI.png",
         title: "TAIHRI: Task-Aware 3D Human Keypoints Localization for Close-Range Human-Robot Interaction",
         authors: "Ao Li*, Yonggen Ling*, Yiyang Lin, Yuji Wang, Yong Deng, <strong>Yansong Tang#</strong>",
@@ -845,4 +901,6 @@ const publications = [
         topics: ["Multimodal understanding"],
     }
 ];
-module.exports = publications;
+if (typeof module !== "undefined" && module.exports) {
+    module.exports = publications;
+}
