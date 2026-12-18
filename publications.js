@@ -4,7 +4,7 @@ const publications = [
         title: "Narrative Action Evaluation With Contrastive Text Generation",
         authors: "Shiyi Zhang*, <strong>Yansong Tang*#</strong>, Tianrui Zhu*, Sule Bai, Guangyi Chen, Lei Chen, Junle Wang, Jiwen Lu",
         venue: "IEEE Transactions on Pattern Analysis and Machine Intelligence (<strong>TPAMI</strong>)",
-        year: 2026,
+        year: 2027,
         links: [
             { label: "Paper", url: "https://ieeexplore.ieee.org/document/11812684" },
             { label: "Code", url: "https://github.com/shiyi-zh0408/NAE_CVPR2024" },
@@ -93,7 +93,7 @@ const publications = [
         title: "CLAP: Contrastive Latent Action Pretraining for Learning Vision-Language-Action Models from Human Videos",
         authors: "Chubin Zhang, Jianan Wang, Zifeng Gao, Yue Su, Tianru Dai, Cai Zhou, Jiwen Lu, <strong>Yansong Tang#</strong>",
         venue: "IEEE Transactions on Robotics (<strong>TRO</strong>)",
-        year: 2026,
+        year: 2027,
         links: [
             { label: "arXiv", url: "https://arxiv.org/abs/2601.04061" },
             { label: "Project Page", url: "https://lin-shan.com/CLAP" },
@@ -177,7 +177,7 @@ const publications = [
     {
         image: "images/webp/CuRe.webp",
         title: "CuRe: Claim-Level Rubric Rewards for Video Captioning",
-        authors: "Mingqi Gao*, Hongyuan Dong*, Yifei Chen*, Zhisheng Zhong, Zheng Ruan, Wenjin Hou, Yu Chen, Han Hu, <strong>Yansong Tang#</strong>",
+        authors: "Mingqi Gao*, Hongyuan Dong*, Yifei Chen*, Zhisheng Zhong, Zheng Ruan, Wenjin Hou, Yu Chen, Han Hu, Shuyan Li#, <strong>Yansong Tang</strong>",
         venue: "The Fifteenth International Conference on Learning Representations (<strong>ICLR</strong>)",
         year: 2027,
         links: [
