@@ -202,6 +202,21 @@ const publications = [
         topics: ["Multimodal understanding"],
     },
     {
+        image: "images/webp/SRPO.webp",
+        title: "Directly Aligning the Full Diffusion Trajectory with Fine-Grained Human Preference",
+        authors: "Xiangwei Shen*, Zhimin Li*, Zhantao Yang, Shiyi Zhang, Yingfang Zhang, Donghao Li, Chunyu Wang, Qinglin Lu, <strong>Yansong Tang#</strong>",
+        venue: "The Forty-First AAAI Conference on Artificial Intelligence (<strong>AAAI</strong>)",
+        year: 2027,
+        links: [
+            { label: "arXiv", url: "https://arxiv.org/abs/2509.06942" },
+            { label: "Code", url: "https://github.com/Tencent-Hunyuan/SRPO" },
+            { label: "Project Page", url: "https://tencent.github.io/srpo-project-page/" },
+        ],
+        description: "SRPO uses fine-grained human preferences to guide image generation across the full diffusion trajectory.",
+        selected: true,
+        topics: ["Visual generation"],
+    },
+    {
         image: "images/webp/AdaThinkV.webp",
         title: "AdaThinkV: Adaptive Thinking for Token-Efficient Video Reasoning",
         authors: "Jingqi Tian*, Haoji Zhang*, Lin Chen*, Hongbo Jin, Haonan Xu, Tianrui Zhu, Xingming Shui, Shilin Ma, Wenjing Yang, <strong>Yansong Tang#</strong>",
