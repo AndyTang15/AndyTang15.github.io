@@ -71,6 +71,12 @@ document.addEventListener('DOMContentLoaded', function () {
         pubList.innerHTML = html;
     }
 
+    // Show each group's markers only when Yansong Tang shares that role.
+    function formatAuthors(authors) {
+        const markers = authors.match(/\bYansong Tang([*#]*)/)?.[1] || '';
+        return authors.replace(/[*#]/g, mark => markers.includes(mark) ? mark : '');
+    }
+
     // Publication HTML
     function renderPub(pub) {
         // 匹配 images/xxx.任意图片后缀，转为 images/webp/xxx.webp
@@ -84,7 +90,7 @@ document.addEventListener('DOMContentLoaded', function () {
                 </td>
                 <td class="pub-text-cell">
                     <div class="publication-title">${pub.title}</div>
-                    <div class="publication-authors">${pub.authors}</div>
+                    <div class="publication-authors">${formatAuthors(pub.authors)}</div>
                     <div class="publication-venue">${pub.venue}, ${pub.year}</div>
                     <div class="publication-links">
                         ${pub.links ? pub.links.map(link => `<a href="${link.url}">[${link.label}]</a>`).join(' ') : ''}
